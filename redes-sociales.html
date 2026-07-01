@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contenido para Redes Sociales | güiro audiovisual</title>
+    
+    <link rel="icon" type="image/x-icon" href="recursos/favicon-guiro.png">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Manrope', 'sans-serif'] },
+                    colors: {
+                        'primary-dark': '#161008',
+                        'header-bg': '#2D2110',
+                        'primary-light': '#F2F1F1',
+                        'accent-yellow': '#E9AF4F',
+                        'accent-blue': '#318DD1',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        @keyframes fadeInSlideUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-on-scroll { opacity: 0; }
+        .active-animation { animation: fadeInSlideUp 0.8s ease forwards; }
+        
+        /* Efectos de Iluminación (Hover) para los packs */
+        .pack-card { transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        .pack-yellow:hover { border-color: #E9AF4F; box-shadow: 0 0 40px rgba(233, 175, 79, 0.35); transform: translateY(-8px); }
+        .pack-blue:hover { border-color: #318DD1; box-shadow: 0 0 40px rgba(49, 141, 209, 0.35); transform: translateY(-8px); }
+    </style>
+</head>
+
+<body class="bg-primary-dark text-primary-light font-sans">
+
+    <header class="fixed top-0 w-full z-50 bg-header-bg/95 backdrop-blur-sm shadow-xl">
+        <div class="container mx-auto px-8 py-4 flex justify-between items-center">
+            <a href="https://guiroav.com" class="flex items-center">
+                <img src="recursos/guiro-logotipo.svg" alt="Logo güiro" class="w-10 h-10">
+                <span class="ml-3 font-bold tracking-tighter text-xl hidden sm:block italic uppercase">güiro</span>
+            </a>
+            <div class="flex items-center space-x-6">
+                <a href="https://wa.me/5491162488257?text=Hola,%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20paquetes%20de%20contenido%20para%20redes%20que%20ofrecen." class="hover:text-accent-yellow transition text-xl">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="pt-44 pb-20 px-6">
+        <div class="max-w-4xl mx-auto text-center animate-on-scroll active-animation">
+            <h1 class="text-5xl md:text-7xl font-extrabold text-accent-yellow mb-8 leading-tight tracking-tightest">
+                Creación de Contenido para Redes Sociales
+            </h1>
+            <p class="text-xl md:text-2xl text-primary-light/90 leading-relaxed mb-10">
+                Reels y Shorts estratégicos para posicionar tu marca, captar la atención de tu audiencia y mantener una presencia digital constante.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#packs" class="bg-accent-yellow text-primary-dark font-bold py-4 px-10 rounded-full hover:bg-white transition shadow-lg">Ver Packs</a>
+                <a href="https://wa.me/5491162488257?text=Hola,%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20paquetes%20de%20contenido%20para%20redes%20que%20ofrecen." class="border border-white/20 py-4 px-10 rounded-full hover:bg-white/10 transition">Consultar ahora</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-header-bg/20 border-y border-white/5">
+        <div class="container mx-auto px-6 max-w-4xl text-center animate-on-scroll">
+            <h2 class="text-3xl font-bold mb-6 italic text-accent-blue">El contenido es el rey, la constancia es la reina</h2>
+            <p class="text-lg md:text-xl text-primary-light/80 leading-relaxed mb-8">
+                Diseñamos formatos dinámicos y verticales optimizados para el algoritmo de Instagram y TikTok. Grabamos en bloque para que optimices tu tiempo y tengas posteos cubiertos durante todo el mes.
+            </p>
+            <p class="text-lg md:text-xl text-primary-light/80">
+                En <strong>Güiro Audiovisual</strong> aportamos nuestra calidad artesanal para que tus videos se destaquen del resto.
+            </p>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-24 px-6">
+        <div class="container mx-auto">
+            <div class="text-center mb-16 animate-on-scroll">
+                <h2 class="text-3xl md:text-4xl font-extrabold mb-4 uppercase tracking-tighter">Nuestro Estándar de Calidad</h2>
+                <div class="w-20 h-1 bg-accent-yellow mx-auto mb-6"></div>
+                <p class="text-primary-light/60 max-w-2xl mx-auto italic">
+                    Aplicamos el mismo criterio estético y narrativo de nuestras grandes producciones a tus piezas de redes sociales.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-6xl mx-auto">
+                <div class="group animate-on-scroll">
+                    <div class="aspect-video mb-4 rounded-2xl overflow-hidden bg-header-bg border border-white/10 shadow-2xl transition-transform group-hover:scale-[1.01]">
+                        <iframe class="w-full h-full" src="https://www.youtube.com/embed/6hb_4ZPc08s" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <h3 class="text-xl font-bold text-accent-yellow">Psicología al desnudo</h3>
+                    <p class="text-sm text-primary-light/40 italic">#DirecciónDeArte #CalidadVisual</p>
+                </div>
+                <div class="group animate-on-scroll" style="animation-delay: 0.2s;">
+                    <div class="aspect-video mb-4 rounded-2xl overflow-hidden bg-header-bg border border-white/10 shadow-2xl transition-transform group-hover:scale-[1.01]">
+                        <iframe class="w-full h-full" src="https://www.youtube.com/embed/UrhOGHqUWLE" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                    <h3 class="text-xl font-bold text-accent-yellow">Cuentos en el limbo</h3>
+                    <p class="text-sm text-primary-light/40 italic">#FormatoOriginal #Retención</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="packs" class="py-24 px-6 bg-header-bg/10">
+        <div class="container mx-auto">
+            <h2 class="text-4xl font-extrabold text-center mb-16 text-accent-yellow uppercase tracking-tighter">Packs de Contenido</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch max-w-7xl mx-auto">
+                
+              
+
+                <a href="https://wa.me/5491162488257?text=Hola,%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20el%20Pack%20Medium%20de%20redes." class="pack-card pack-yellow bg-primary-dark p-8 rounded-3xl border-2 border-accent-yellow/50 flex flex-col animate-on-scroll relative group lg:scale-105 z-10" style="animation-delay: 0.2s;">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-accent-yellow text-primary-dark text-[10px] font-black px-4 py-1.5 rounded-full uppercase tracking-widest shadow-lg">Más Elegido</div>
+                    <div class="mb-8 mt-2">
+                        <i class="fas fa-rocket text-accent-yellow text-4xl mb-4 group-hover:scale-110 transition-transform"></i>
+                        <h3 class="text-2xl font-black mb-1">Pack Medium</h3>
+                        <p class="text-[10px] tracking-widest uppercase text-accent-yellow font-black">Presencia constante</p>
+                    </div>
+                    <ul class="space-y-4 text-primary-light/70 mb-10 flex-grow text-sm">
+                        <li><i class="fas fa-check text-accent-yellow mr-3"></i><strong>12 videos</strong> verticales optimizados</li>
+                        <li><i class="fas fa-check text-accent-yellow mr-3"></i>1 jornada de grabación (hasta 4hs)</li>
+                        <li><i class="fas fa-check text-accent-yellow mr-3"></i>Asesoramiento básico de contenido</li>
+                        <li><i class="fas fa-check text-accent-yellow mr-3"></i>Edición pro (subtítulos y color)</li>
+                        <li><i class="fas fa-check text-accent-yellow mr-3"></i>2 rondas de corrección por video</li>
+                    </ul>
+                    <div class="pt-6 border-t border-white/10">
+                        <p class="text-xs opacity-50 mb-1 font-bold tracking-widest uppercase">Inversión Mensual:</p>
+                        <p class="text-4xl font-black text-accent-yellow group-hover:scale-105 transition-transform origin-left">$ 650.000.-</p>
+                    </div>
+                </a>
+
+                <a href="https://wa.me/5491162488257?text=Hola,%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20el%20Plan%20Pro%20de%20redes." class="pack-card pack-blue bg-primary-dark p-8 rounded-3xl border border-white/10 flex flex-col animate-on-scroll group" style="animation-delay: 0.4s;">
+                    <div class="mb-8">
+                        <i class="fas fa-fire text-accent-blue text-4xl mb-4 group-hover:scale-110 transition-transform"></i>
+                        <h3 class="text-2xl font-black mb-1">Plan Pro</h3>
+                        <p class="text-[10px] tracking-widest uppercase text-accent-blue font-black">Convertir redes en ventas</p>
+                    </div>
+                    <ul class="space-y-4 text-primary-light/70 mb-10 flex-grow text-sm">
+                        <li><i class="fas fa-check text-accent-yellow mr-3"></i>Definición de objetivos y estrategia integral</li>
+						 <li><i class="fas fa-check text-accent-yellow mr-3"></i><strong>Gestión de pauta</strong> en Instagram</li>
+                        <li><i class="fas fa-check text-accent-yellow mr-3"></i><strong>24 videos</strong> verticales</li>
+                        <li><i class="fas fa-check text-accent-yellow mr-3"></i>1 jornada extendida (hasta 6hs)</li>
+                        <li><i class="fas fa-check text-accent-yellow mr-3"></i>Edición premium</li>
+                        <li><i class="fas fa-check text-accent-yellow mr-3"></i>2 rondas de correcciones por video</li>
+                    </ul>
+                    <div class="pt-6 border-t border-white/10">
+                        <p class="text-xs opacity-50 mb-1 font-bold tracking-widest uppercase">Inversión Mensual:</p>
+                        <p class="text-4xl font-black text-accent-yellow group-hover:scale-105 transition-transform origin-left">$ 1.200.000.-</p>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 bg-primary-dark border-y border-white/5">
+        <div class="container mx-auto px-6 text-center max-w-3xl">
+            <p class="text-primary-light/50 text-sm leading-relaxed">
+                ¿Buscás una estrategia audiovisual integral o campañas comerciales? <br class="hidden md:block"> 
+                Como estudio boutique, también realizamos <strong>producciones a medida</strong> adaptadas a presupuestos corporativos. <br>
+                <a href="https://wa.me/5491162488257?text=Hola,%20quisiera%20consultar%20por%20un%20proyecto%20a%20medida." class="text-accent-yellow font-bold underline hover:text-white transition">Consultanos por proyectos custom.</a>
+            </p>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-primary-light text-primary-dark text-center">
+        <div class="container mx-auto max-w-3xl animate-on-scroll">
+            <h2 class="text-4xl md:text-5xl font-black mb-8 leading-tight">¿Listo para profesionalizar tus redes?</h2>
+            <p class="text-lg mb-12 opacity-80">Escribinos y te ayudamos a diseñar el plan de contenidos que mejor se adapte a tu marca.</p>
+            <a href="https://wa.me/5491162488257?text=Hola,%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20paquetes%20de%20contenido%20para%20redes%20que%20ofrecen." target="_blank" class="inline-block py-5 px-12 bg-primary-dark text-primary-light font-bold rounded-full hover:bg-accent-blue transition-all duration-300 shadow-2xl text-xl uppercase tracking-widest">
+                👉 Hablemos por WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center text-primary-light/30 text-xs border-t border-white/5">
+        güiro audiovisual &copy; 2025 | Buenos Aires, Argentina
+    </footer>
+
+    <a href="https://wa.me/5491162488257?text=Hola,%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20paquetes%20de%20contenido%20para%20redes%20que%20ofrecen." target="_blank" rel="noopener noreferrer" 
+       class="fixed bottom-6 right-6 z-[100] bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-all duration-300 group">
+        <i class="fab fa-whatsapp text-3xl"></i>
+        <span class="absolute right-16 bg-white text-primary-dark px-3 py-1 rounded-lg text-sm font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-300 shadow-xl pointer-events-none whitespace-nowrap">
+            ¡Hablemos por WhatsApp!
+        </span>
+    </a>
+
+    <script>
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active-animation');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>

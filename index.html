@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+
+<link rel="canonical" href="https://guiroav.com/">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Producción Audiovisual, Branded Content y Podcast | güiro audiovisual</title>
+	<meta name="description" content="Estudio de producción audiovisual especializado en Branded Content, Videos Institucionales y E-learning. Creamos formatos originales con dedicación de artesano.">
+	
+	<link rel="icon" type="image/x-icon" href="recursos/favicon-guiro.png">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <script>
+        // Configuración de colores y tipografía personalizados de Tailwind
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Manrope', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary-dark': '#161008', // Negro principal
+                        'header-bg': '#2D2110', // Fondo del Header
+                        'primary-light': '#F2F1F1', // Blanco principal
+                        'accent-yellow': '#E9AF4F',  // Acento amarillo
+                        'accent-blue': '#318DD1', // Acento celeste
+                    },
+                    // Ajuste para hacer las letras más juntas (tracking)
+                    letterSpacing: {
+                        tightest: '-.05em', // Personalizado para el título
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+	
+	
+	/* Asegura que el honeypot esté oculto de todas las maneras posibles */
+#pot-field {
+    position: absolute !important;
+    left: -9999px !important;
+    top: -9999px !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+}
+	
+	
+        /* 1. ANIMACIÓN DE APARICIÓN (FADE IN SUAVE) */
+        @keyframes fadeInSlideUp {
+            from {
+                opacity: 0;
+                transform: translateY(10px); /* Movimiento más leve */
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .animate-on-scroll {
+            opacity: 0;
+            /* La animación se asigna dinámicamente en JS para que se active al scrollear */
+        }
+        
+        /* 2. ESTILO DEL MODAL DE REEL (OSCURECIMIENTO LEVE) */
+        .reel-modal {
+            background-color: rgba(0, 0, 0, 0.8);
+            transition: opacity 0.3s ease-in-out;
+        }
+
+        /* 3. Estilo para que el video loop cubra la tarjeta de proyecto */
+        .project-video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            width: auto;
+            height: auto;
+            z-index: 0;
+            transform: translate(-50%, -50%);
+        }
+		
+		
+/* CLASES PARA EL COMPORTAMIENTO DEL HEADER (FINAL Y ESTABLE - ALTURA AJUSTADA) */
+#main-header {
+transition: background-color 0.5s ease, box-shadow 0.5s ease;
+padding-top: 0.75rem; /* Altura base */
+padding-bottom: 0.75rem; /* Altura base */
+}
+
+/* Define la posición BAJA inicial para los elementos internos (AJUSTE MÓVIL) */
+#main-header:not(.header-scrolled) .container a,
+#main-header:not(.header-scrolled) .container nav,
+#main-header:not(.header-scrolled) .container div {
+margin-top: 0.7rem; /* AJUSTE: Reducido para subirlo (equivale a mt-6) */
+margin-bottom: 0;
+transition: margin-top 0.5s ease;
+}
+
+@media (min-width: 768px) {
+#main-header:not(.header-scrolled) .container a,
+#main-header:not(.header-scrolled) .container nav,
+#main-header:not(.header-scrolled) .container div {
+margin-top: 1.7rem; /* AJUSTE: Reducido de mt-16 a mt-10 (2.5rem) */
+}
+}
+
+.header-scrolled {
+background-color: #2D2110;
+box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+
+
+.video-crop-container iframe {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+    object-position: 50% 0%; /* 50% (horizontal, centrado) 0% (vertical, arriba) */
+  
+}
+
+
+    /* ... Tus otras reglas CSS ... */
+
+    /* CLASES DE AJUSTE VERTICAL FINO */
+    .video-pos-30 {
+        /* 50% horizontal (centrado), 30% vertical (sube un poco, anclando arriba) */
+        object-position: 50% 30% !important; 
+    }
+    .video-pos-40 {
+        /* 50% horizontal, 40% vertical (más cerca del centro) */
+        object-position: 50% 40% !important; 
+    }
+    .video-pos-20 {
+        /* 50% horizontal, 20% vertical (sube más, más cerca del tope) */
+        object-position: 50% 20% !important; 
+    }
+    
+    /* Nota: Usamos !important para asegurarnos de que esta regla sobrescriba */
+    /* cualquier otra posición que pueda estar aplicando Tailwind por defecto. */
+
+    /* ... Tus otras reglas CSS ... */
+
+
+    </style>
+	
+	<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1931975427713872');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1931975427713872&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+	
+	
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-REC0WS3XSX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  // Configuración de destinos
+  gtag('config', 'G-REC0WS3XSX');      // Analytics
+  gtag('config', 'AW-17907628406');    // Ads Cuenta Vieja
+  gtag('config', 'AW-17942408251');    // Ads Cuenta Nueva
+
+  // Función de conversión unificada que dispara a las dos cuentas
+  function gtag_report_conversion(url) {
+    // 1. Reporte para Cuenta Vieja
+    gtag('event', 'conversion', {
+        'send_to': 'AW-17907628406/gcyXCK_fmfIbEPbygttC'
+    });
+
+    // 2. Reporte para Cuenta Nueva (con valor y moneda)
+    gtag('event', 'conversion', {
+        'send_to': 'AW-17942408251/RxHGCOvpvPUbELvYzetC',
+        'value': 1.0,
+        'currency': 'ARS'
+    });
+	
+	// 3. NUEVO: Conversión de LinkedIn
+    if (window.lintrk) {
+        window.lintrk('track', { conversion_id: 26408081 });
+    }
+
+    return false;
+  }
+</script>
+	
+	
+</head>
+
+<body class="bg-primary-dark text-primary-light">
+
+    <header id="main-header" class="fixed top-0 w-full z-50">
+      <div class="container mx-auto px-8 flex justify-between items-center">
+            <a href="#home" class="flex items-center space-x-2">
+                <span class="text-accent-yellow text-3xl font-extrabold"><img src="recursos/guiro-logotipo.svg" alt="Logo de güiro audiovisual" class="w-12 h-12"></span>
+            </a>
+            
+            <nav class="hidden md:flex space-x-6 text-sm font-semibold mx-auto">
+                <a href="#proyectos-section" class="hover:text-accent-yellow transition">Proyectos</a>
+                <a href="#servicios" class="hover:text-accent-yellow transition">Servicios</a>
+                <a href="#nosotros" class="hover:text-accent-yellow transition">Nosotros</a>
+                <a href="#contacto" class="hover:text-accent-yellow transition">Contacto</a>
+				
+            </nav>
+            
+            <div class="flex space-x-4 text-primary-light text-lg">
+                <a href="https://www.instagram.com/guiroaudiovisual/" target="_blank" class="hover:text-accent-yellow transition"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/company/guiroaudiovisual/" target="_blank" class="hover:text-accent-yellow transition"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://www.youtube.com/@guiroaudiovisual" target="_blank" class="hover:text-accent-yellow transition"><i class="fab fa-youtube"></i></a>
+                <a href="#contacto" class="hover:text-accent-yellow transition"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="relative h-screen overflow-hidden flex items-center justify-center text-center">
+        <video autoplay muted loop playsinline webkit-playsinline pointer-events-none poster="recursos/img/poster_video.jpg" class="absolute z-0 w-full h-full object-cover opacity-50">
+            <source src="recursos/videos/video.mp4" type="video/mp4">
+        </video>
+        
+        <div class="relative z-10 max-w-4xl px-8 animate-on-scroll" style="animation-delay: 0.1s;">
+            <h1 class="text-6xl md:text-8xl font-extrabold text-accent-yellow mb-6 leading-tight tracking-tightest">
+                güiro audiovisual
+            </h1>
+            <p class="text-xl md:text-2xl text-primary-light mb-8">
+                Creamos contenidos digitales <br>con <span class="text-accent-blue font-bold">dedicación de artesano</span>.
+            </p>
+            <button id="open-reel-btn" class="inline-block py-3 px-8 text-lg bg-primary-light text-primary-dark font-semibold rounded-full hover:bg-opacity-80 transition duration-300 shadow-xl">
+                Demo Reel
+            </button>
+        </div>
+        
+        
+    </section>
+
+    <div>
+
+       <section id="proyectos-section" class="py-20 bg-primary-dark">
+    <div class="container mx-auto px-4">
+        <div class="space-y-5 max-w-6xl mx-auto">
+
+            <a href="#" class="project-link block rounded-2xl overflow-hidden shadow-2xl relative group h-80 animate-on-scroll" data-project="limbo" style="animation-delay: 0.1s;">
+    
+    <video autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="recursos/img/poster_cuentos.jpg" 
+        class="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:opacity-100 transition duration-500 video-pos-40 pointer-events-none z-0">
+        <source src="recursos/videos/portadas/portada-cuentosenellimbo.mp4" type="video/mp4"> 
+    </video>
+    
+    <div class="absolute inset-0 p-8 flex flex-col justify-center bg-primary-dark bg-opacity-40 group-hover:bg-opacity-20 transition duration-500 z-10 pointer-events-none">
+        <h3 class="text-3xl font-extrabold text-primary-light">Cuentos en el limbo</h3>
+        <p class="text-sm text-primary-light/80">#AudioLibro #SerieWeb #FormatoOriginal</p>
+    </div>
+
+</a>
+			
+			
+			
+			<a href="#" class="project-link block rounded-2xl overflow-hidden shadow-2xl relative group h-80 animate-on-scroll" data-project="psicologia" style="animation-delay: 0.1s;">
+    <video autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="recursos/img/poster_pad.jpg" 
+        class="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:opacity-100 transition duration-500 video-pos-40 pointer-events-none z-0">
+        <source src="recursos/videos/portadas/portada-pad.mp4" type="video/mp4"> 
+    </video>
+    
+    <div class="absolute inset-0 p-8 flex flex-col justify-center bg-primary-dark bg-opacity-40 group-hover:bg-opacity-20 transition duration-500 z-10 pointer-events-none">
+        <h3 class="text-3xl font-extrabold text-primary-light">Psicología al desnudo</h3>
+        <p class="text-sm text-primary-light/80">#Podcast #PsiMammoliti #Temporada4</p>
+    </div>
+		</a>
+		
+
+	
+<a href="#" class="project-link block rounded-2xl overflow-hidden shadow-2xl relative group h-80 animate-on-scroll" data-project="buzon" style="animation-delay: 0.1s;">
+    <video autoplay muted loop playsinline webkit-playsinline preload="metadata" poster="recursos/img/poster_buzon.jpg" 
+        class="absolute inset-0 w-full h-full object-cover opacity-70 group-hover:opacity-100 transition duration-500 video-pos-40 pointer-events-none z-0">
+        <source src="recursos/videos/portadas/portada-buzonpad.mp4" type="video/mp4"> 
+    </video>
+    
+    <div class="absolute inset-0 p-8 flex flex-col justify-center bg-primary-dark bg-opacity-40 group-hover:bg-opacity-20 transition duration-500 z-10 pointer-events-none">
+        <h3 class="text-3xl font-extrabold text-primary-light">Buzón de Psicología al desnudo</h3>
+        <p class="text-sm text-primary-light/80">#Podcast #PsiMammoliti</p>
+    </div>
+		</a>
+
+
+        </div>
+    </div>
+</section>
+
+        <section id="proyecto-detalle" class="py-20 bg-primary-dark hidden">
+    <div class="container mx-auto px-4 max-w-4xl">
+        <button id="back-to-projects" class="mb-6 inline-flex items-center text-accent-blue hover:text-accent-yellow transition font-semibold">
+            <i class="fas fa-arrow-left mr-2"></i> Volver a Proyectos
+        </button>
+        
+        <div class="bg-primary-light text-primary-dark p-10 md:p-16 shadow-xl min-h-[50vh] animate-on-scroll">
+            <h2 id="detalle-titulo" class="text-4xl md:text-5xl font-extrabold text-center mb-4">Título del Proyecto</h2>
+            <p id="detalle-tags" class="text-center text-lg mb-8 text-gray-700">#Tags</p>
+            
+            <div id="detalle-video-container" class="aspect-video bg-gray-300 flex items-center justify-center shadow-inner mb-8">
+                </div>
+            
+                      <div id="detalle-work-detail-container">
+                </div>
+            
+            <div id="detalle-stills-container" class="mt-8">
+                </div>
+
+            <div id="detalle-full-season-btn-container" class="mt-8">
+                </div>
+
+
+            
+        </div>
+    </div>
+</section>
+
+    </div>
+
+
+<div class="my-10 pt-10 border-t border-gray-700/50 max-w-4xl mx-auto">
+    </div>
+	
+	
+	
+    <hr id="servicios" class="border-t border-primary-dark">
+	
+<section id="servicios-section" class="relative z-10 bg-primary-dark overflow-hidden">
+    <div class="container mx-auto px-6 md:px-16 py-24"> <h2 class="text-4xl md:text-5xl font-extrabold text-accent-yellow mb-12 text-center">Nuestros Servicios</h2>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+            
+            <div class="bg-header-bg p-8 rounded-xl shadow-2xl border-t-4 border-accent-yellow">
+                <i class="fas fa-podcast text-4xl text-accent-yellow mb-4"></i>
+                <h3 class="text-2xl font-bold mb-3 text-primary-light">Branded Content y Podcast</h3>
+                <p class="text-primary-light/80">
+                    Desarrollamos formatos e ideas originales que dialogan con la comunidad digital. Trabajamos mezclando técnicas y conceptos, para lograr una identidad única. 
+                </p>
+            </div>
+
+            <div class="bg-header-bg p-8 rounded-xl shadow-2xl border-t-4 border-accent-blue">
+                <i class="fas fa-handshake text-4xl text-accent-blue mb-4"></i>
+                <h3 class="text-2xl font-bold mb-3 text-primary-light">Videos Institucionales y de Producto</h3>
+                <p class="text-primary-light/80">
+                    Creamos la pieza clave para tu sitio web, presentaciones o campañas. Nos enfocamos en tu necesidad y presupuesto, para lograr tu comunicación ideal.
+                </p>
+            </div>
+            
+            <div class="bg-header-bg p-8 rounded-xl shadow-2xl border-t-4 border-accent-yellow">
+                <i class="fas fa-chalkboard-teacher text-4xl text-accent-yellow mb-4"></i>
+                <h3 class="text-2xl font-bold mb-3 text-primary-light">Producción de Cursos y E-learning</h3> 
+                <p class="text-primary-light/80">
+                    Transformamos tu conocimiento en videos educativos respetando la identidad de tu marca, garantizando la calidad técnica y la estructura pedagógica que tu contenido necesita.
+                </p>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <div class="bg-header-bg p-6 rounded-xl shadow-lg border-l-4 border-accent-blue">
+                <h4 class="text-xl font-bold mb-2 text-accent-blue">Motion Graphics</h4>
+                <p class="text-primary-light/80 text-sm">
+                    Diseño y animación 2D para videos explicativos, comerciales y gráficos animados. Respetamos tu identidad visual o construimos una acorde al proyecto.
+                </p>
+            </div>
+
+            <div class="bg-header-bg p-6 rounded-xl shadow-lg border-l-4 border-accent-blue">
+                <h4 class="text-xl font-bold mb-2 text-accent-blue">Edición de video y de audio</h4>
+                <p class="text-primary-light/80 text-sm">
+                    Trabajamos con dedicación sobre tu material para obtener el mejor resultado de edición. Realizamos la corrección de color, retoques de audio y la entrega en los formatos que necesitas.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+   
+   
+   <div class="my-10 pt-10 border-t border-gray-700/50 max-w-4xl mx-auto">
+    </div>
+
+    <hr class="border-t border-primary-dark">
+
+    <section id="nosotros" class="py-20 bg-primary-dark">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <div class="bg-primary-light text-primary-dark shadow-xl animate-on-scroll">
+                <div class="grid grid-cols-1 md:grid-cols-2">
+                    
+                    <div class="relative min-h-[300px] md:min-h-full">
+                        <img src="placeholder-equipo.jpg" alt="Foto del equipo Güiro Audiovisual" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-primary-dark opacity-30"></div>
+                    </div>
+
+                    <div class="p-10 md:p-16 flex flex-col justify-center">
+                        <h2 class="text-5xl font-extrabold mb-8 text-center">Nosotros</h2>
+                        <p class="text-left text-lg text-gray-700">
+Somos un equipo de profesionales de amplia trayectoria en la industria audiovisual.<br>
+Contamos en nuestro equipo con guionistas, directores de fotografía, directores de arte, editores, motion graphers y productores especializados en contenidos digitales. 
+                           
+						   </p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="border-t border-primary-dark">
+
+<section id="contacto" class="py-20 bg-primary-dark">
+    <div class="container mx-auto px-4 max-w-xl">
+        <h2 class="text-3xl font-bold text-center mb-8 text-accent-yellow">Contactanos</h2>
+
+        <div class="relative group animate-on-scroll">
+    <div class="block p-6 bg-primary-light text-primary-dark text-center shadow-xl">      
+        <div class="flex flex-col md:flex-row items-center justify-center gap-3">
+            <p id="email-text" class="text-2xl md:text-3xl font-extrabold break-all">
+                hola@guiroav.com
+            </p>
+          
+        </div>
+        
+        <a href="mailto:hola@guiroav.com" class="text-xs mt-3 block text-blue-600 hover:underline font-semibold">
+            Abrir en mi aplicación de correo
+        </a>
+    </div>
+	
+	<div class="space-y-4 mb-10 animate-on-scroll">
+      
+            <a href="https://wa.me/5491162488257" target="_blank" class="block p-4 bg-[#25D366] text-white text-center shadow-xl hover:scale-[1.02] transition-transform duration-300 flex items-center justify-center space-x-3">
+                <i class="fab fa-whatsapp text-2xl"></i>
+                <span class="text-lg font-bold">Chateá con nosotros</span>
+            </a>
+        </div>
+</div>
+		
+		
+		
+		
+		
+		
+		
+		
+		
+
+        <div class="flex items-center my-10 opacity-30">
+            <div class="flex-grow border-t border-primary-light"></div>
+            <span class="px-4 text-sm uppercase tracking-widest">o envianos un mensaje</span>
+            <div class="flex-grow border-t border-primary-light"></div>
+        </div>
+
+
+<div class="bg-primary-light text-primary-dark p-8 shadow-xl animate-on-scroll">
+    <form id="contact-form" action="send_mail.php" method="POST">
+        <div class="mb-4">
+            <label for="nombre" class="block text-sm font-medium mb-1">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" class="w-full border border-gray-300 p-3 outline-none focus:ring-2 focus:ring-accent-yellow">
+        </div>
+        <div class="mb-4">
+            <label for="empresa" class="block text-sm font-medium mb-1">Empresa</label>
+            <input type="text" id="empresa" name="empresa" class="w-full border border-gray-300 p-3 outline-none">
+        </div>
+        <div class="mb-4">
+            <label for="email" class="block text-sm font-medium mb-1">E-Mail</label>
+            <input type="email" id="email" name="email" class="w-full border border-gray-300 p-3 outline-none" required>
+        </div>
+        <div class="mb-6">
+            <label for="mensaje" class="block text-sm font-medium mb-1">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4" class="w-full border border-gray-300 p-3 outline-none resize-none" required></textarea>
+        </div>
+        
+        <div style="display: none;" aria-hidden="true">
+            <input type="text" name="pot-field" id="pot-field" value="">
+        </div>
+        
+        <input type="hidden" name="_subject" value="FormContacto - guiro">
+
+        <button type="submit" id="submit-btn" class="w-full bg-primary-dark text-primary-light py-4 font-bold hover:bg-opacity-90 transition duration-300">
+            Enviar
+        </button>
+    </form>
+
+ <div id="form-message" style="display: none;" class="mt-4 text-center"></div>
+</div>
+            </div>
+ </section>
+ 
+        
+            
+
+            <div class="text-center mt-6 p-4 bg-primary-light text-primary-dark shadow-xl animate-on-scroll" style="animation-delay: 0.2s;">
+                <div class="flex justify-center space-x-6 text-2xl">
+                    <a href="https://www.linkedin.com/company/guiroaudiovisual/" target="_blank" class="hover:text-accent-yellow transition"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://www.instagram.com/guiroaudiovisual/" target="_blank" class="hover:text-accent-yellow transition"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.youtube.com/@guiroaudiovisual" target="_blank" class="hover:text-accent-yellow transition"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+       
+
+
+    <footer class="py-8 text-center text-sm text-primary-light/50 bg-primary-dark">
+         güiro audiovisual &copy; 2025 | Buenos Aires, Argentina
+    </footer>
+
+    <div id="reel-modal" class="reel-modal fixed inset-0 z-50 flex items-center justify-center p-4 opacity-0 pointer-events-none">
+		<button id="close-reel-modal-btn" class="absolute top-4 right-4 text-primary-light text-4xl hover:text-accent-yellow transition z-50">
+                &times;
+            </button>      
+	  <div class="relative w-full max-w-5xl bg-primary-light text-primary-dark shadow-2xl p-4 transform scale-95 transition-transform duration-300">
+         
+            <div class="aspect-video">
+                <iframe id="reel-iframe" width="100%" height="100%" src="" frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen class="w-full h-full">
+                </iframe>
+            </div>
+            <h3 class="text-center text-xl font-bold mt-4 text-primary-dark">Demo Reel</h3>
+        </div>
+    </div>
+	
+	<div id="lightbox-modal" class="reel-modal fixed inset-0 z-[60] flex items-center justify-center p-4 opacity-0 pointer-events-none">
+		<button id="close-lightbox-btn" class="absolute top-4 right-4 text-primary-light text-4xl hover:text-accent-yellow transition z-[70]">
+                &times;
+            </button>      
+        <div class="relative max-w-7xl max-h-full overflow-hidden">
+            <img id="lightbox-image" src="" alt="Imagen de Galería Ampliada" class="w-full h-auto max-h-[95vh] object-contain">
+        </div>
+    </div>
+
+    <script>
+	 
+// Data de Proyectos
+const REEL_VIDEO_URL = "https://www.youtube.com/embed/KwuUfDy6znE";
+
+const projectsData = {
+    limbo: { 
+        title: 'Cuentos en el limbo', 
+        tags: '#AudioLibro #SerieWeb #FormatoOriginal', 
+		videoEmbed: '<iframe width="100%" height="100%" src="https://www.youtube.com/embed/UrhOGHqUWLE" title="Cuentos en el limbo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>', 
+        // NUEVOS CAMPOS A AGREGAR:
+        stills: [
+            'recursos/stills/limbo_1.jpg',
+            'recursos/stills/limbo_2.jpg',
+            'recursos/stills/limbo_3.jpg',
+			'recursos/stills/limbo_4.jpg',
+			'recursos/stills/limbo_5.jpg',
+			'recursos/stills/limbo_6.jpg'
+			
+        ],
+        fullSeasonLink: 'https://www.youtube.com/watch?v=GzrMYvxO86Q&list=PLCUAP_QHXan0xTl8LGRSNU4IQgCziNtu_&index=1', // URL de la playlist/canal completo
+        workDetail: "<p><strong>Cuentos en el limbo</strong> es un videopodcast original de güiro audiovisual. En cada episodio se lee un cuento corto.<br><br>Desde el inicio buscamos un formato con identidad, reconocible, y que pudiera repetirse sin perder frescura. Una vez definida la propuesta estética —El tono, la puesta de luces y la escenografía— grabamos la temporada completa en una sola jornada de rodaje. <br><br>El proyecto fue pensado desde las posibilidades reales de producción, sin que eso afectara la calidad. Esto nos permitió concentrarnos en lo importante y optimizar recursos de forma creativa. El resultado es una temporada de diez episodios que recorren clásicos de la literatura universal y argentina, que ya puede verse completa en YouTube y Spotify."
+    
+	
+	},
+    psicologia: { 
+        title: 'Psicología al desnudo', 
+        tags: '#Podcast #PsiMammoliti', 
+        videoEmbed: '<iframe width="100%" height="100%" src="https://www.youtube.com/embed/6hb_4ZPc08s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>', 
+        info: '',
+        // NUEVOS CAMPOS A AGREGAR:
+        stills: [
+            'recursos/stills/pad_1.jpg',
+            'recursos/stills/pad_2.jpg',
+			'recursos/stills/pad_3.jpg',
+			'recursos/stills/pad_4.jpg',
+			'recursos/stills/pad_5.jpg',
+			'recursos/stills/pad_6.jpg'
+        ],
+        fullSeasonLink: 'https://youtu.be/RAQE23Wq7j4?list=PLvQ_mAkEtbZ7JlKF9oEQ86_SBNxu3DPhH&t=11',
+        workDetail: '<p>Produjimos la <strong>temporada 4</strong> de <strong>Psicología al desnudo</strong>, uno de los podcasts más escuchados del mundo.<br><br> Trabajamos en conjunto con el equipo de PsiMammoliti, nuestra apuesta fue a elevar el nivel audiovisual del proyecto. Empezamos desarrollando una propuesta estética integral: Cámara, iluminación, sonido y ambientación. Buscamos que la identidad visual acompañara el crecimiento del contenido.<br><br>El resultado nos dejó más que satisfechos: en pocas semanas rodamos más de 40 episodios y logramos un esquema de edición ágil y ordenado. Todo se entregó en fecha y sin inconvenientes. Así, logramos elevar el contenido desde la identidad audiovisual.</p>'
+    },
+   
+   
+       buzon: { 
+        title: 'Buzón de Psicología al desnudo', 
+        tags: '#Podcast #PsiMammoliti', 
+        videoEmbed: '<iframe width="100%" height="100%" src="https://www.youtube.com/embed/30vwbMLdICM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>', 
+        info: 'Descripción detallada de Psicología al desnudo...',
+        // NUEVOS CAMPOS A AGREGAR:
+        stills: [
+            'recursos/stills/buzonpad_1.jpg',
+            'recursos/stills/buzonpad_2.jpg',
+			'recursos/stills/buzonpad_3.jpg',
+			'recursos/stills/buzonpad_4.jpg',
+			'recursos/stills/buzonpad_5.jpg',
+			'recursos/stills/buzonpad_6.jpg'
+        ],
+        fullSeasonLink: 'https://www.youtube.com/watch?v=lLtvRxsgbeE&list=PLoeS29xX4_PuAPVoMe7FDFXk_1LHeKNb8&index=2',
+        workDetail: '<p>El <strong>Buzón de Psicología al desnudo</strong> es un spin off del podcast principal.<br><br>Desarrollamos este formato en el que Marina responde audios de oyentes y los usa como punto de partida para abordar distintos conceptos de Psicología. La idea era conservar la frescura y cercanía del podcast original, pero con un ritmo más dinámico. <br><br>El resultado fue un formato más directo, de edición rápida y con una identidad propia dentro del universo del podcast.'
+    },
+	
+	    cartas: { 
+        title: 'Cartas al libertador', 
+        tags: '#Animación #Educativo #FormatoOriginal', 
+        videoEmbed: '<iframe width="100%" height="100%" src="https://www.youtube.com/embed/7Cez-MOZ_AY?si=eW3wCgVkYqnKVf6v" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>', 
+        info: 'Descripción detallada de Psicología al desnudo...',
+        // NUEVOS CAMPOS A AGREGAR:
+        stills: [
+            'recursos/stills/psico_still_1.jpg',
+            'recursos/stills/psico_still_2.jpg'
+        ],
+        fullSeasonLink: 'https://www.youtube.com/@guiroaudiovisual',
+        workDetail: '**Rol:** Desarrollo de branding, diseño de estudio y Edición de sonido. **Resultado:** Consolidación de un formato de video podcast de alta retención.'
+    },
+   
+   
+   
+   
+};
+	 
+	 
+	 
+		
+
+// LÓGICA DEL HEADER DINÁMICO (FINAL Y ESTABLE)
+const mainHeader = document.getElementById('main-header');
+window.addEventListener('scroll', () => {
+const isScrolled = window.scrollY > 50;
+mainHeader.classList.toggle('header-scrolled', isScrolled);
+});
+
+
+
+
+        // 1. Lógica del Modal de Reel (Ver proyectos)
+        const reelModal = document.getElementById('reel-modal');
+        const reelIframe = document.getElementById('reel-iframe');
+        const openReelBtn = document.getElementById('open-reel-btn');
+        const closeReelModalBtn = document.getElementById('close-reel-modal-btn');
+
+        function openReelModal() {
+			reelIframe.src = REEL_VIDEO_URL;
+            reelModal.classList.remove('pointer-events-none');
+            reelModal.classList.add('opacity-100');
+            document.querySelector('#reel-modal > div').classList.remove('scale-95');
+        }
+
+        function closeReelModal() {
+            reelIframe.src = '';
+            reelModal.classList.remove('opacity-100');
+            document.querySelector('#reel-modal > div').classList.add('scale-95');
+            setTimeout(() => {
+                reelModal.classList.add('pointer-events-none');
+            }, 300);
+        }
+
+        openReelBtn.addEventListener('click', openReelModal);
+        closeReelModalBtn.addEventListener('click', closeReelModal);
+        reelModal.addEventListener('click', (e) => {
+            if (e.target === reelModal) {
+                closeReelModal();
+            }
+        });
+
+
+ // 2. Lógica de Navegación a Detalle de Proyecto (Pág 3)
+const projectsSection = document.getElementById('proyectos-section');
+const detailSection = document.getElementById('proyecto-detalle');
+const backButton = document.getElementById('back-to-projects');
+
+document.querySelectorAll('.project-link').forEach(link => {
+    link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const projectId = link.dataset.project;
+        const data = projectsData[projectId];
+
+
+// --- 1. GENERAR LA GALERÍA DE STILLS ---
+        let stillsHTML = '';
+        if (data.stills && data.stills.length > 0) {
+            
+            const numStills = data.stills.length;
+            let desktopColsClass = 'md:grid-cols-3'; // Por defecto para 3 o más
+            let containerAlignment = '';
+            
+            // Lógica de grilla dinámica (Opcional, pero recomendado)
+            if (numStills === 1) {
+                desktopColsClass = 'md:grid-cols-1 md:max-w-xl';
+                containerAlignment = 'mx-auto';
+            } else if (numStills === 2) {
+                desktopColsClass = 'md:grid-cols-2 md:max-w-3xl';
+                containerAlignment = 'mx-auto';
+            }
+            
+            stillsHTML = `
+                <div class="grid grid-cols-2 ${desktopColsClass} ${containerAlignment} gap-2 mb-8 pt-8 border-t border-gray-200">
+                    ${data.stills.map(src => `
+                        <img src="${src}" alt="Still del proyecto ${data.title}" 
+                             class="w-full h-auto object-cover shadow-md cursor-pointer hover:opacity-80 transition"
+                             onclick="openLightbox('${src}')">
+                    `).join('')}
+                </div>
+            `;
+        }
+        
+        // --- 2. GENERAR EL BOTÓN A LA TEMPORADA COMPLETA ---
+        let fullSeasonButtonHTML = '';
+        if (data.fullSeasonLink) {
+             fullSeasonButtonHTML = `
+   <a href="${data.fullSeasonLink}" target="_blank" class="block w-full text-center bg-primary-dark text-primary-light py-4 text-xl font-bold shadow-lg hover:bg-accent-yellow hover:text-primary-dark transition duration-300 mb-8 mt-4">
+       Ver Temporada Completa <i class="fas fa-external-link-alt ml-2"></i>
+   </a>
+`;
+        }
+
+        // --- 3. GENERAR EL BLOQUE DE DETALLE DEL TRABAJO ---
+		let workDetailHTML = '';
+		if (data.workDetail) {
+     // Ya no necesitamos 'whitespace-pre-line' porque el formato (negritas y saltos) 
+     // viene directamente con etiquetas HTML (<strong>, <br>) desde 'projectsData'.
+     workDetailHTML = `
+        <div class="bg-primary-dark/5 text-gray-700 p-6 rounded-lg border-l-4 border-accent-yellow mt-8">
+       
+            <p class="text-gray-700">${data.workDetail}</p>
+        </div>
+    `;
+        }
+
+
+        // Cargar Contenido principal y video
+        document.getElementById('detalle-titulo').textContent = data.title;
+        document.getElementById('detalle-tags').textContent = data.tags;
+        
+        document.getElementById('detalle-video-container').innerHTML = `
+            <div class="relative w-full aspect-video video-crop-container">
+                ${data.videoEmbed}
+            </div>
+        `;
+        
+        // --- 4. ENSAMBLAR TODOS LOS NUEVOS ELEMENTOS EN SUS CONTENEDORES ---
+		document.getElementById('detalle-work-detail-container').innerHTML = workDetailHTML;
+        document.getElementById('detalle-stills-container').innerHTML = stillsHTML;
+        document.getElementById('detalle-full-season-btn-container').innerHTML = fullSeasonButtonHTML;
+ 
+
+
+        // Transición de Sección
+        projectsSection.classList.add('hidden');
+        detailSection.classList.remove('hidden');
+
+        // Scroll al inicio de la sección de detalle
+        detailSection.scrollIntoView({ behavior: 'smooth' });
+    });
+});
+
+backButton.addEventListener('click', () => { 
+    // Limpiar los nuevos contenedores al volver
+    document.getElementById('detalle-video-container').innerHTML = ''; 
+    document.getElementById('detalle-stills-container').innerHTML = ''; 
+    document.getElementById('detalle-full-season-btn-container').innerHTML = '';
+    document.getElementById('detalle-work-detail-container').innerHTML = ''; 
+    
+    detailSection.classList.add('hidden'); 
+    projectsSection.classList.remove('hidden'); 
+    projectsSection.scrollIntoView({ behavior: 'smooth' }); 
+});
+
+
+
+// 3. NUEVA LÓGICA DE CIERRE INTUITIVO DE LA TARJETA DE DETALLE
+
+// Obtener el enlace de navegación 'Proyectos'
+const navLinkProyectos = document.querySelector('nav a[href="#proyectos-section"]');
+
+// A. Cerrar al hacer clic en el enlace de navegación 'Proyectos'
+if (navLinkProyectos) {
+    navLinkProyectos.addEventListener('click', (e) => {
+        // Solo si la sección de detalle está abierta (no tiene la clase 'hidden')
+        if (!detailSection.classList.contains('hidden')) {
+            e.preventDefault(); // Evita el salto de ancla antes de cerrar
+            
+            // Usamos el mismo clic del botón 'Volver' para hacer el cierre limpio
+            backButton.click(); 
+            
+            // Aseguramos el scroll a la sección Proyectos después del cierre
+            setTimeout(() => {
+                projectsSection.scrollIntoView({ behavior: 'smooth' });
+            }, 300); // Esperamos 300ms para la transición
+        }
+    });
+}
+
+
+// B. Cerrar al hacer clic fuera de la tarjeta (en el fondo oscuro de la sección)
+detailSection.addEventListener('click', (e) => {
+    // Si la sección de detalle está abierta Y el elemento clicado es la sección misma (el fondo oscuro)
+    if (e.target.id === 'proyecto-detalle' && !detailSection.classList.contains('hidden')) {
+        backButton.click(); // Usa el mismo mecanismo de cierre
+    }
+});
+
+
+
+
+
+
+        // 3. Animación de Scroll (Punto 1 - Activación por Scroll)
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animation = 'fadeInSlideUp 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94) both';
+                    observer.unobserve(entry.target); // Desactiva la observación una vez animado
+                }
+            });
+        }, { threshold: 0.1 }); 
+
+        document.querySelectorAll('.animate-on-scroll').forEach(item => {
+            item.style.opacity = '0'; // Inicialmente oculto
+            item.style.animationFillMode = 'both';
+            observer.observe(item);
+        });
+
+
+// --- LÓGICA DEL FORMULARIO DE CONTACTO ---
+const contactForm = document.getElementById('contact-form');
+const formMessage = document.getElementById('form-message');
+
+if (contactForm && formMessage) {
+    contactForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+
+        const btn = document.getElementById('submit-btn');
+        const originalBtnText = btn.innerText;
+        
+        btn.disabled = true;
+        btn.innerText = 'Enviando...';
+
+        const formData = new FormData(this);
+
+        fetch('send_mail.php', {
+            method: 'POST',
+            body: formData
+        })
+        .then(response => response.json())
+        .then(data => {
+            if (data.success) {
+			// === LÍNEA PARA GOOGLE ADS ===
+                gtag_report_conversion('https://guiroav.com'); 
+                // =============================
+			
+                // 1. OCULTAMOS EL FORMULARIO
+                contactForm.style.display = 'none';
+
+// 2. REEMPLAZAMOS EL CONTENIDO DEL MENSAJE
+formMessage.innerHTML = `
+    <div class="py-10" style="opacity: 1 !important; visibility: visible !important;">
+        <i class="fas fa-check-circle text-5xl text-blue-500 mb-4 block"></i>
+        <h3 class="text-2xl font-bold text-primary-dark mb-2" style="color: #161008 !important;">¡Mensaje enviado!</h3>
+        <p class="text-gray-600" style="color: #4b5563 !important;">Gracias por escribirnos. Te contactaremos pronto.</p>
+    </div>
+`;
+
+// 3. MOSTRAMOS EL CONTENEDOR
+formMessage.style.display = 'block';
+formMessage.classList.remove('hidden');
+
+            } else {
+                alert("Error: " + data.message);
+                btn.disabled = false;
+                btn.innerText = originalBtnText;
+            }
+        })
+        .catch(error => {
+            console.error('Error:', error);
+            alert("Error de conexión al enviar.");
+            btn.disabled = false;
+            btn.innerText = originalBtnText;
+        });
+    });
+}
+
+// --- LÓGICA DEL LIGHTBOX (VISOR DE IMAGENES) ---
+const lightboxModal = document.getElementById('lightbox-modal');
+const lightboxImage = document.getElementById('lightbox-image');
+const closeLightboxBtn = document.getElementById('close-lightbox-btn');
+
+function openLightbox(src) {
+    lightboxImage.src = src;
+    lightboxModal.classList.remove('pointer-events-none', 'opacity-0');
+    lightboxModal.classList.add('opacity-100');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeLightbox() {
+    lightboxModal.classList.remove('opacity-100');
+    lightboxModal.classList.add('opacity-0');
+    setTimeout(() => {
+        lightboxModal.classList.add('pointer-events-none');
+        document.body.style.overflow = '';
+    }, 300);
+}
+
+if(closeLightboxBtn) closeLightboxBtn.addEventListener('click', closeLightbox);
+if(lightboxModal) lightboxModal.addEventListener('click', (e) => {
+    if (e.target === lightboxModal) closeLightbox();
+});
+
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && lightboxModal && lightboxModal.classList.contains('opacity-100')) {
+        closeLightbox();
+    }
+});
+
+// --- FUNCIÓN COPIAR EMAIL ---
+function copyEmail() {
+    const emailText = document.getElementById('email-text').innerText;
+    const statusText = document.getElementById('copy-status');
+    
+    if (navigator.clipboard) {
+        navigator.clipboard.writeText(emailText).then(() => {
+            if(statusText) {
+                statusText.innerText = '¡Copiado!';
+                statusText.parentElement.classList.add('bg-green-400');
+                setTimeout(() => {
+                    statusText.innerText = 'Copiar';
+                    statusText.parentElement.classList.remove('bg-green-400');
+                }, 2000);
+            }
+        });
+    }
+}
+
+
+
+
+    </script>
+	
+
+
+
+
+
+<a href="https://wa.me/5491162488257" target="_blank" rel="noopener noreferrer" 
+   class="fixed bottom-6 right-6 z-[100] bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:bg-[#20ba5a] hover:scale-110 transition-all duration-300 group"
+   aria-label="Contactar por WhatsApp">
+    <i class="fab fa-whatsapp text-3xl"></i>
+    
+    <span class="absolute right-16 bg-white text-primary-dark px-3 py-1 rounded-lg text-sm font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-300 shadow-xl pointer-events-none whitespace-nowrap">
+        ¡Hablemos por WhatsApp!
+    </span>
+</a>
+
+
+<script type="text/javascript">
+_linkedin_partner_id = "9556241";
+window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
+window._linkedin_data_partner_ids.push(_linkedin_partner_id);
+</script><script type="text/javascript">
+(function(l) {
+if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b])};
+window.lintrk.q=[]}
+var s = document.getElementsByTagName("script")[0];
+var b = document.createElement("script");
+b.type = "text/javascript";b.async = true;
+b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
+s.parentNode.insertBefore(b, s);})(window.lintrk);
+</script>
+<noscript>
+<img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=9556241&fmt=gif" />
+</noscript>
+
+
+</body>
+
+	
+
+</html>

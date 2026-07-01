@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Producción de Videopodcast Premium | Güiro Audiovisual</title>
+    
+    <link rel="icon" type="image/x-icon" href="recursos/favicon-guiro.png">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Manrope', 'sans-serif'] },
+                    colors: {
+                        'primary-dark': '#161008',
+                        'header-bg': '#2D2110',
+                        'primary-light': '#F2F1F1',
+                        'accent-yellow': '#E9AF4F',
+                        'accent-blue': '#318DD1',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        @keyframes fadeInSlideUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-on-scroll { opacity: 0; }
+        .active-animation { animation: fadeInSlideUp 0.8s ease forwards; }
+        
+        /* Efecto de resplandor para los packs con fondo claro */
+        .pack-card { transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        .pack-yellow:hover { border-color: #E9AF4F; box-shadow: 0 15px 40px rgba(233, 175, 79, 0.2); }
+        .pack-blue:hover { border-color: #318DD1; box-shadow: 0 15px 40px rgba(49, 141, 209, 0.15); }
+    </style>
+	
+	<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17942408251"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'AW-17942408251');
+
+      function gtag_whatsapp_conversion() {
+        gtag('event', 'conversion', {
+          'send_to': 'AW-17942408251/XRvlCIGPjKQcELvYzetC',
+          'value': 1.0,
+          'currency': 'ARS'
+        });
+      }
+    </script>
+</head>
+
+<body class="bg-primary-dark text-primary-light font-sans">
+
+    <header id="main-header" class="fixed top-0 w-full z-50 bg-transparent transition-all duration-300">
+        <div class="container mx-auto px-8 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center">
+                <img src="recursos/guiro-logotipo.svg" alt="Logo güiro" class="w-10 h-10">
+                <span class="ml-3 font-bold tracking-tighter text-xl hidden sm:block italic">Güiro Audiovisual</span>
+            </a>
+            <div class="flex items-center space-x-6">
+                <a href="#contacto" class="hover:text-accent-yellow transition text-xl"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </header>
+
+<section class="relative min-h-screen flex flex-col items-center justify-center overflow-hidden pt-32 pb-24 px-6">
+        
+        <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-10 opacity-90">
+            <source src="recursos/videos/hero-podcast.mp4" type="video/mp4">
+        </video>
+        
+        <div class="absolute inset-0 bg-primary-dark/40 z-20"></div>
+        
+        <div class="max-w-4xl mx-auto text-center relative z-30 animate-w-full animate-on-scroll active-animation bg-primary-dark/20 p-8 md:p-10 rounded-2xl border border-white/10 shadow-2xl mb-8">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white mb-6 leading-[1.1]">
+                Posicioná tu marca. <br class="hidden md:block">
+                <span class="text-3xl md:text-5xl text-accent-yellow italic block -mt-1">En una sola tarde.</span>
+            </h1>
+            
+            <p class="text-lg md:text-xl text-white leading-relaxed mb-8 max-w-3xl mx-auto font-semibold">
+                Producimos <span class="text-accent-yellow font-bold opacity-100">tu videopodcast</span> con calidad cinematográfica.
+                <span class="block text-base md:text-lg font-normal text-primary-light/90 mt-4 leading-normal">
+                    Formato llave en mano para empresas y profesionales líderes. <br class="hidden md:block"> Vos solo hablas, nosotros nos encargamos del resto.
+                </span>
+            </p>
+            
+            <div class="flex justify-center gap-4">
+                <a href="#packs" class="bg-accent-yellow text-primary-dark font-bold py-4 px-8 rounded-full hover:bg-white transition-all duration-300 shadow-xl uppercase tracking-wider text-sm">
+                    VER PLANES
+                </a>
+            </div>
+        </div>
+
+        <div class="absolute bottom-6 left-1/2 -translate-x-1/2 z-30 text-accent-yellow/70 animate-bounce hint-scroll cursor-pointer">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 13l-7 7-7-7m14-8l-7 7-7-7" />
+            </svg>
+        </div>
+    </section>
+
+    <section class="py-20 bg-header-bg/30">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                
+                <div class="animate-on-scroll space-y-8">
+                    <div>
+                        <h2 class="text-3xl font-bold mb-4 italic">Multiplicá tu contenido</h2>
+                        <p class="text-lg text-primary-light/80 mb-6">
+                            Creamos un ecosistema completo para tus canales digitales.
+                        </p>
+                        <p class="text-lg text-primary-light/80">
+                            <strong>1 Episodio = 4 Clips Verticales.</strong><br>
+                            Optimizadas para captar atención en Reels, Shorts y LinkedIn.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-wrap gap-3">
+                        <div class="bg-primary-dark py-3 px-5 rounded-xl border border-white/5 shadow-xl flex items-center gap-2 min-w-[130px] justify-center">
+                            <i class="fab fa-instagram text-xl text-accent-yellow"></i>
+                            <span class="text-xs font-bold uppercase tracking-wider text-white">Reels</span>
+                        </div>
+                        <div class="bg-primary-dark py-3 px-5 rounded-xl border border-white/5 shadow-xl flex items-center gap-2 min-w-[130px] justify-center">
+                            <i class="fab fa-youtube text-xl text-accent-blue"></i>
+                            <span class="text-xs font-bold uppercase tracking-wider text-white">Shorts</span>
+                        </div>
+                        <div class="bg-primary-dark py-3 px-5 rounded-xl border border-white/5 shadow-xl flex items-center gap-2 min-w-[130px] justify-center">
+                            <i class="fab fa-tiktok text-xl text-white"></i>
+                            <span class="text-xs font-bold uppercase tracking-wider text-white">TikTok</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="animate-on-scroll" style="animation-delay: 0.2s;">
+                    <div class="grid grid-cols-2 gap-4 sm:gap-6 max-w-lg mx-auto justify-items-center">
+                        
+                        <div class="w-full max-w-[180px] sm:max-w-[220px] aspect-[9/16] rounded-2xl overflow-hidden bg-primary-dark border border-white/10 shadow-2xl transition-transform hover:scale-[1.02]">
+                            <video autoplay loop muted playsinline class="w-full h-full object-cover">
+                                <source src="recursos/videos/referencia-short.mp4" type="video/mp4">
+                            </video>
+                        </div>
+
+                        <div class="w-full max-w-[180px] sm:max-w-[220px] aspect-[9/16] rounded-2xl overflow-hidden bg-primary-dark border border-white/10 shadow-2xl transition-transform hover:scale-[1.02]">
+                            <video autoplay loop muted playsinline class="w-full h-full object-cover">
+                                <source src="recursos/videos/referencia-short2.mp4" type="video/mp4">
+                            </video>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-24 px-6 bg-primary-dark">
+        <div class="container mx-auto">
+            <div class="text-center mb-16 animate-on-scroll">
+                <h2 class="text-4xl font-extrabold mb-4">Nuestras producciones</h2>
+                <p class="text-primary-light/60 max-w-2xl mx-auto italic">
+                    Desde formatos originales y series web hasta podcasts posicionados globalmente. Este es nuestro estándar de calidad y narrativa visual.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+                <div class="group animate-on-scroll">
+                    <div class="aspect-video mb-4 rounded-xl overflow-hidden bg-header-bg border border-white/10 shadow-2xl transition-transform group-hover:scale-[1.02]">
+                        <iframe class="w-full h-full" src="https://www.youtube.com/embed/6hb_4ZPc08s" title="Psicología al desnudo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <h3 class="text-xl font-bold text-accent-yellow group-hover:translate-x-2 transition-transform">Psicología al desnudo</h3>
+                    <p class="text-sm text-primary-light/50">Producción integral & Diseño visual</p>
+                </div>
+                <div class="group animate-on-scroll" style="animation-delay: 0.2s;">
+                    <div class="aspect-video mb-4 rounded-xl overflow-hidden bg-header-bg border border-white/10 shadow-2xl transition-transform group-hover:scale-[1.02]">
+                        <iframe class="w-full h-full" src="https://www.youtube.com/embed/UrhOGHqUWLE" title="Cuentos en el limbo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <h3 class="text-xl font-bold text-accent-yellow group-hover:translate-x-2 transition-transform">Cuentos en el limbo</h3>
+                    <p class="text-sm text-primary-light/50">Formato original & Dirección de arte</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="packs" class="py-24 px-6 bg-primary-light text-primary-dark">
+        <div class="container mx-auto">
+            <h2 class="text-4xl font-extrabold text-center mb-16 text-primary-dark">Planes de Producción</h2>
+            
+          <!-- In-Company Pro (Con Promoción Ajustada) -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch max-w-7xl mx-auto mb-16">
+    
+    <!-- 1. In-Company Starter -->
+    <div class="pack-card pack-blue bg-white p-8 rounded-2xl border border-primary-dark/10 flex flex-col animate-on-scroll group cursor-default relative shadow-md">
+        <div class="relative z-30 flex flex-col h-full">
+            <div class="mb-6">
+                <i class="fas fa-microphone text-accent-blue text-3xl mb-4 group-hover:animate-pulse"></i>
+                <h3 class="text-2xl font-bold mb-1">In-Company Starter</h3>
+                <span class="text-[10px] tracking-widest uppercase text-accent-blue font-bold">Locación del cliente</span>
+            </div>
+            <ul class="space-y-4 text-primary-dark/80 mb-10 flex-grow">
+                <li><i class="fas fa-check text-accent-yellow mr-3"></i><strong>1 Episodio completo</strong></li>
+                <li><i class="fas fa-check text-accent-yellow mr-3"></i><strong>4 Clips</strong> verticales.</li>
+                <li><i class="fas fa-check text-accent-yellow mr-3"></i>Rodaje ágil en tu oficina.</li>
+                <li><i class="fas fa-check text-accent-yellow mr-3"></i>Postproducción pro.</li>
+            </ul>
+            <div class="pt-6 border-t border-primary-dark/10 mt-auto">
+                <p class="text-sm opacity-60 mb-2">Inversión:</p>
+                <p class="text-4xl font-black text-primary-dark">$ 790.000.-</p>
+            </div>
+            <a href="https://wa.me/5491162488257?text=Hola,%20estoy%20interesado%20en%20el%20plan%20In-Company%20Starter." onclick="gtag_whatsapp_conversion();" target="_blank" class="w-full text-center bg-primary-dark text-white font-bold py-3 px-6 rounded-full hover:bg-accent-blue transition-all duration-300 uppercase tracking-wider text-xs mt-6">Consultar disponibilidad</a>
+        </div>
+    </div>
+
+    <!-- 2. In-Company Pro -->
+    <div class="pack-card pack-yellow bg-white p-8 rounded-2xl border-2 border-accent-yellow flex flex-col animate-on-scroll relative group cursor-default lg:scale-105 z-10 shadow-xl">
+        <div class="relative z-30 flex flex-col h-full">
+            <div class="mb-6">
+                <i class="fas fa-video text-accent-yellow text-3xl mb-4 group-hover:animate-pulse"></i>
+                <h3 class="text-2xl font-bold mb-1">In-Company Pro</h3>
+                <span class="text-[10px] tracking-widest uppercase text-accent-yellow font-bold">Locación del cliente</span>
+            </div>
+            <ul class="space-y-4 text-primary-dark/80 mb-10 flex-grow">
+                <li><i class="fas fa-check text-accent-yellow mr-3"></i><strong>3 Episodios completos</strong></li>
+                <li><i class="fas fa-check text-accent-yellow mr-3"></i><strong>12 Clips</strong> verticales.</li>
+                <li><i class="fas fa-check text-accent-yellow mr-3"></i><strong>Set móvil en tus oficinas.</strong></li>
+                <li><i class="fas fa-check text-accent-yellow mr-3"></i>Subtitulado dinámico.</li>
+            </ul>
+            <div class="pt-6 border-t border-accent-yellow/30 mt-auto">
+                <div class="flex justify-between items-end mb-2">
+                    <p class="text-sm opacity-60">Inversión:</p>
+                    <span class="bg-accent-yellow/20 text-accent-yellow text-[10px] font-black px-2 py-0.5 rounded uppercase tracking-wider">Promo Julio</span>
+                </div>
+                <div class="flex flex-col items-start">
+                    <p class="text-lg font-medium text-primary-dark/40 line-through decoration-primary-dark/30">$ 1.150.000</p>
+                    <p class="text-4xl font-black text-accent-yellow">$ 1.050.000.-</p>
+                </div>
+            </div>
+            <a href="https://wa.me/5491162488257?text=Hola,%20me%20interesa%20la%20Promo%20de%20Julio%20para%20el%20plan%20In-Company%20Pro." onclick="gtag_whatsapp_conversion();" target="_blank" class="w-full text-center bg-primary-dark text-white font-bold py-3 px-6 rounded-full hover:bg-accent-yellow hover:text-primary-dark transition-all duration-300 uppercase tracking-wider text-xs mt-6">Aprovechar promoción</a>
+        </div>
+    </div>
+
+    <!-- 3. Pro Studio Premium -->
+    <div class="pack-card pack-blue bg-white p-8 rounded-2xl border border-primary-dark/10 flex flex-col animate-on-scroll group cursor-default relative shadow-md">
+        <div class="relative z-30 flex flex-col h-full">
+            <div class="mb-6">
+                <i class="fas fa-building text-accent-blue text-3xl mb-4 group-hover:animate-pulse"></i>
+                <h3 class="text-2xl font-bold mb-1">Pro Studio Premium</h3>
+                <span class="text-[10px] tracking-widest uppercase text-accent-blue font-bold">Estudio Profesional</span>
+            </div>
+            <ul class="space-y-4 text-primary-dark/80 mb-10 flex-grow">
+                <li><i class="fas fa-check text-accent-yellow mr-3"></i><strong>3 Episodios completos</strong></li>
+                <li><i class="fas fa-check text-accent-yellow mr-3"></i><strong>12 Clips</strong> verticales.</li>
+                <li><i class="fas fa-check text-accent-yellow mr-3"></i><strong>Alquiler de estudio.</strong></li>
+                <li><i class="fas fa-check text-accent-yellow mr-3"></i>Setup multi-cámara pro.</li>
+            </ul>
+            <div class="pt-6 border-t border-primary-dark/10 mt-auto">
+                <div class="flex justify-between items-end mb-2">
+                    <p class="text-sm opacity-60">Inversión:</p>
+                    <span class="bg-accent-blue/10 text-accent-blue text-[10px] font-black px-2 py-0.5 rounded uppercase tracking-wider">Promo Julio</span>
+                </div>
+                <div class="flex flex-col items-start">
+                    <p class="text-lg font-medium text-primary-dark/40 line-through decoration-primary-dark/30">$ 1.550.000</p>
+                    <p class="text-4xl font-black text-primary-dark group-hover:text-accent-blue transition-colors duration-300">$ 1.400.000.-</p>
+                </div>
+            </div>
+            <a href="https://wa.me/5491162488257?text=Hola,%20me%20interesa%20la%20Promo%20de%20Julio%20para%20el%20plan%20Pro%20Studio%20Premium." onclick="gtag_whatsapp_conversion();" target="_blank" class="w-full text-center bg-primary-dark text-white font-bold py-3 px-6 rounded-full hover:bg-accent-blue transition-all duration-300 uppercase tracking-wider text-xs mt-6">Aprovechar promoción</a>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+			<div class="max-w-4xl mx-auto bg-primary-dark/[0.03] border border-primary-dark/5 rounded-2xl p-6 text-center animate-on-scroll" style="animation-delay: 0.5s;">
+                <p class="text-primary-dark/70 text-sm md:text-base leading-relaxed mb-4">
+                    También realizamos <strong>producciones a medida</strong> con designs de escenografía e iluminación complejos.
+                </p>
+                <div class="flex flex-wrap items-center justify-center gap-4 text-sm font-bold">
+                    <span class="text-primary-dark/50 font-medium text-xs uppercase tracking-wider block w-full md:w-auto md:inline mb-1 md:mb-0">Consultanos por proyectos custom:</span>
+                    
+                    <a href="https://wa.me/5491162488257?text=Hola,%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20un%20proyecto%20custom%20o%20producci%C3%B3n%20a%20medida." 
+                       onclick="gtag_whatsapp_conversion();" 
+                       target="_blank" 
+                       class="flex items-center gap-2 text-primary-dark hover:text-accent-blue transition bg-white/50 hover:bg-white border border-primary-dark/10 px-4 py-2 rounded-full shadow-sm">
+                        <i class="fab fa-whatsapp text-lg text-[#25D366]"></i>
+                        +54 9 11 6248-8257
+                    </a>
+                    
+                    <a href="mailto:hola@guiroav.com?subject=Consulta%20por%20Proyecto%20Custom%20-%20Videopodcast" 
+                       class="flex items-center gap-2 text-primary-dark hover:text-accent-blue transition bg-white/50 hover:bg-white border border-primary-dark/10 px-4 py-2 rounded-full shadow-sm">
+                        <i class="fas fa-envelope text-lg text-accent-yellow"></i>
+                        hola@guiroav.com
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+	
+	<section class="py-20 bg-primary-dark border-t border-white/5">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-center mb-16 text-white">Preguntas Frecuentes</h2>
+            
+            <div class="space-y-4">
+                <details class="group border-b border-white/10 pb-4 [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex justify-between items-center text-accent-yellow font-bold text-xl cursor-pointer list-none py-3 select-none hover:text-white transition-colors duration-300">
+                        <h3>¿Entregan los cortes para Reels y TikTok?</h3>
+                        <span class="ml-4 transition-transform duration-300 group-open:-rotate-180 text-accent-yellow">
+                            <i class="fas fa-chevron-down"></i>
+                        </span>
+                    </summary>
+                    <p class="text-primary-light/80 leading-relaxed mt-3 pl-1">
+                        Sí. En los paquetes incluimos la edición de clips verticales con subtítulos, listos para que los subas a Instagram, TikTok y YouTube Shorts.
+                    </p>
+                </details>
+
+                <details class="group border-b border-white/10 pb-4 [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex justify-between items-center text-accent-yellow font-bold text-xl cursor-pointer list-none py-3 select-none hover:text-white transition-colors duration-300">
+                        <h3>¿En dónde se graba? ¿Tengo que conseguir un estudio?</h3>
+                        <span class="ml-4 transition-transform duration-300 group-open:-rotate-180 text-accent-yellow">
+                            <i class="fas fa-chevron-down"></i>
+                        </span>
+                    </summary>
+                    <p class="text-primary-light/80 leading-relaxed mt-3 pl-1">
+                        Grabamos donde te sientas más cómodo. Trasladamos nuestro set móvil a tus oficinas o local. Y también contamos con un estudio ya armado en Zona Norte, Buenos Aires.</p>
+                </details>
+
+                <details class="group border-b border-white/10 pb-4 [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex justify-between items-center text-accent-yellow font-bold text-xl cursor-pointer list-none py-3 select-none hover:text-white transition-colors duration-300">
+                        <h3>¿Qué pasa si me trabo o me pongo nervioso al hablar?</h3>
+                        <span class="ml-4 transition-transform duration-300 group-open:-rotate-180 text-accent-yellow">
+                            <i class="fas fa-chevron-down"></i>
+                        </span>
+                    </summary>
+                    <p class="text-primary-light/80 leading-relaxed mt-3 pl-1">
+                        Es lo más común del mundo. Grabamos en un ambiente relajado y, gracias a la edición, eliminamos baches, muletillas o errores para que el resultado final quede impecable.
+                    </p>
+                </details>
+
+                <details class="group border-b border-white/10 pb-4 [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex justify-between items-center text-accent-yellow font-bold text-xl cursor-pointer list-none py-3 select-none hover:text-white transition-colors duration-300">
+                        <h3>¿Cuánto tardan en entregar el material terminado?</h3>
+                        <span class="ml-4 transition-transform duration-300 group-open:-rotate-180 text-accent-yellow">
+                            <i class="fas fa-chevron-down"></i>
+                        </span>
+                    </summary>
+                    <p class="text-primary-light/80 leading-relaxed mt-3 pl-1">
+                        Entre 3 y 5 días hábiles después del rodaje ya tenés el episodio completo y los clips para redes listos para publicar.
+                    </p>
+                </details>
+				
+				 <details class="group border-b border-white/10 pb-4 [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex justify-between items-center text-accent-yellow font-bold text-xl cursor-pointer list-none py-3 select-none hover:text-white transition-colors duration-300">
+                        <h3>¿Tengo que grabar muchos episodios juntos o puedo hacer uno solo?</h3>
+                        <span class="ml-4 transition-transform duration-300 group-open:-rotate-180 text-accent-yellow">
+                            <i class="fas fa-chevron-down"></i>
+                        </span>
+                    </summary>
+                    <p class="text-primary-light/80 leading-relaxed mt-3 pl-1">
+                        Podés arrancar con un episodio piloto para probar el formato. Sin embargo, lo ideal es grabar en bloques de 2 o 3 episodios; así optimizamos costos y te asegurás de tener contenido para todo el mes.
+                    </p>
+                </details>
+				
+				   <details class="group border-b border-white/10 pb-4 [&_summary::-webkit-details-marker]:hidden">
+                    <summary class="flex justify-between items-center text-accent-yellow font-bold text-xl cursor-pointer list-none py-3 select-none hover:text-white transition-colors duration-300">
+                        <h3>¿Cuánto tiempo me lleva grabar un episodio?</h3>
+                        <span class="ml-4 transition-transform duration-300 group-open:-rotate-180 text-accent-yellow">
+                            <i class="fas fa-chevron-down"></i>
+                        </span>
+                    </summary>
+                    <p class="text-primary-light/80 leading-relaxed mt-3 pl-1">
+                        En una sesión de 2 horas podemos dejar listo un episodio de larga duración y todo el material para tus redes. Nosotros nos ocupamos del montaje y la técnica; vos solo venís a charlar.
+                    </p>
+                </details>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 bg-primary-light text-primary-dark text-center">
+        <div class="container mx-auto max-w-3xl animate-on-scroll">
+            <h2 class="text-4xl md:text-5xl font-black mb-8 leading-tight">¿Empezamos?</h2>
+            <p class="text-lg mb-12 opacity-80">Escribinos y te ayudamos a planificar la producción.</p>
+            <a href="https://wa.me/5491162488257?text=Hola,%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20paquetes%20de%20videopodcast%20que%20ofrecen." onclick="gtag_whatsapp_conversion();" target="_blank" class="inline-block py-5 px-12 bg-primary-dark text-primary-light font-bold rounded-full hover:bg-accent-blue transition-all duration-300 shadow-2xl text-xl uppercase tracking-widest">
+                👉 Consultar disponibilidad
+            </a>
+        </div>
+    </section>
+
+    <footer id="contacto" class="py-16 bg-primary-dark border-t border-white/5 text-center">
+        <div class="max-w-4xl mx-auto px-6 mb-10">
+            <div class="flex flex-wrap justify-center items-center gap-6 md:gap-10 text-sm md:text-base">
+                
+                <a href="mailto:hola@guiroav.com" class="flex items-center gap-2 text-primary-light/70 hover:text-accent-yellow transition-colors duration-300">
+                    <i class="fas fa-envelope text-accent-yellow text-lg"></i>
+                    <span>hola@guiroav.com</span>
+                </a>
+                
+ <a href="https://wa.me/5491162488257" onclick="gtag_whatsapp_conversion();" target="_blank" class="flex items-center gap-2 text-primary-light/70 hover:text-accent-yellow transition-colors duration-300">
+    <i class="fab fa-whatsapp text-[#25D366] text-lg"></i>
+    <span>+54 9 11 6248-8257</span>
+</a>
+                
+                <a href="https://instagram.com/guiroaudiovisual" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-primary-light/70 hover:text-accent-yellow transition-colors duration-300">
+                    <i class="fab fa-instagram text-accent-blue text-lg"></i>
+                    <span>@guiroaudiovisual</span>
+                </a>
+                
+                <a href="https://www.linkedin.com/company/guiroaudiovisual/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-primary-light/70 hover:text-accent-yellow transition-colors duration-300">
+                    <i class="fab fa-linkedin-in text-accent-blue text-lg"></i>
+                    <span>LinkedIn</span>
+                </a>
+                
+            </div>
+        </div>
+        
+        <p class="text-primary-light/30 text-xs">
+            güiro audiovisual &copy; 2026 | Buenos Aires, Argentina
+        </p>
+    </footer>
+
+    <a href="https://wa.me/5491162488257?text=Hola,%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20los%20paquetes%20de%20videopodcast%20que%20ofrecen." onclick="gtag_whatsapp_conversion();" target="_blank" rel="noopener noreferrer" 
+       class="fixed bottom-6 right-6 z-[100] bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-all duration-300 group">
+        <i class="fab fa-whatsapp text-3xl"></i>
+        <span class="absolute right-16 bg-white text-primary-dark px-3 py-1 rounded-lg text-sm font-bold opacity-0 group-hover:opacity-100 transition-opacity duration-300 shadow-xl pointer-events-none whitespace-nowrap">
+            ¡Hablemos por WhatsApp!
+        </span>
+    </a>
+
+    <script>
+        // Control dinámico del Navbar al hacer scroll
+        const header = document.getElementById('main-header');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.remove('bg-transparent');
+                header.classList.add('bg-header-bg/95', 'backdrop-blur-sm', 'shadow-xl');
+            } else {
+                header.classList.add('bg-transparent');
+                header.classList.remove('bg-header-bg/95', 'backdrop-blur-sm', 'shadow-xl');
+            }
+        });
+
+        // Intersection Observer para las animaciones On-Scroll
+        const observerOptions = { threshold: 0.1 };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active-animation');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>

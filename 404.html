@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página no encontrada (Error 404) | güiro audiovisual</title>
+    <meta name="description" content="Parece que te has perdido. La página que buscas no existe en güiro audiovisual. Vuelve al inicio para ver nuestros proyectos y servicios.">
+    
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-dark': '#161008',
+                        'primary-light': '#F4EBD8',
+                        'accent-yellow': '#E9AF4F',
+                        'accent-blue': '#318DD1',
+                        'header-bg': 'rgba(22, 16, 8, 0.95)'
+                    },
+                    fontFamily: {
+                        sans: ['Manrope', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Asegurar que el footer se quede abajo en pantallas altas */
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        main {
+            flex-grow: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+
+<body class="bg-primary-dark text-primary-light font-sans">
+
+    <header class="py-6 px-8 absolute top-0 left-0 w-full z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="/" class="flex items-center group">
+             <img src="recursos/guiro-logotipo.svg" alt="Logo de güiro audiovisual" class="w-12 h-12">                
+            </a>
+        </div>
+    </header>
+
+    <main class="flex-grow flex items-center justify-center px-4">
+        <div class="text-center max-w-2xl mx-auto animate-fade-in-up">
+            <h1 class="text-6genialxl md:text-6xl font-extrabold text-accent-yellow mb-4 leading-none">
+               güiro audiovisual
+            </h1>
+            <h2 class="text-3xl md:text-4xl font-bold mb-6"> ¡Ups! Página no encontrada.
+            </h2>
+            <p class="text-lg text-primary-light/80 mb-10">
+                La página que buscás no existe. Volvamos al inicio.
+            </p>
+            <a href="/" class="inline-block py-3 px-8 text-lg bg-primary-light text-primary-dark font-semibold rounded-full hover:bg-opacity-90 transition duration-300 shadow-xl hover:shadow-2xl hover:-translate-y-1">
+                <i class="fas fa-home mr-2"></i> Volver al Inicio
+            </a>
+        </div>
+    </main>
+
+    <footer class="py-8 bg-black/20 text-center text-primary-light/60 text-sm">
+        <div class="container mx-auto px-4">
+            <p>&copy; 2025 güiro audiovisual.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

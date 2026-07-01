@@ -1,0 +1,11 @@
+# Instrucciones para todos los robots
+User-agent: *
+
+# No permitir que rastreen el script de correo por seguridad
+Disallow: /send_email.php
+
+# Permitir el resto del sitio
+Allow: /
+
+# Ruta al sitemap para facilitar el descubrimiento
+Sitemap: https://guiroav.com/sitemap.xml
